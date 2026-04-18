@@ -1,0 +1,2 @@
+success: 2026/04/16 16:32:10 logs.go:21: Esto es un error en el Logger
+Error: 2026/04/16 16:32:10 logs.go:23: Esto es un error en el Logger
